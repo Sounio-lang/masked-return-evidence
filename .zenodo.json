@@ -1,0 +1,19 @@
+{
+  "upload_type": "dataset",
+  "title": "Evidence for A masked return in the self-compilation of Sounio",
+  "version": "0.2",
+  "description": "<p>Frozen source and compiler, stage0 seed and build receipt, disassembly of 29 direct call sites, entry and return traces, paired results and reproduction scripts for a self-compilation with a masked return mutation.</p><p>On Linux AMD64, extract the archive and run <code>bash check-replay.sh</code>. The first changed return occurs at event 3. The two builds emit identical 97,576-byte ELF files. The comparison covers one frozen self-input.</p><p>Archive SHA-256 bc1d901b3274d04e127cd9ea068b83491e562b9012081b63525ef7bb9e38e6d3</p>",
+  "keywords": [
+    "compiler testing",
+    "self-compilation",
+    "execution tracing",
+    "mutation testing"
+  ],
+  "creators": [
+    {
+      "name": "Agourakis, Demetrios C.",
+      "orcid": "0009-0001-8671-8878",
+      "affiliation": "Biomaterials and Regenerative Medicine Post-Graduate Program, Pontifícia Universidade Católica de São Paulo (PUC-SP), Sorocaba, SP, Brazil"
+    }
+  ]
+}

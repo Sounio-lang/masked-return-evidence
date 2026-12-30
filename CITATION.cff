@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+type: dataset
+title: Evidence for A masked return in the self-compilation of Sounio
+message: Please cite this dataset when using the archived traces or replay materials.
+authors:
+- family-names: Agourakis
+  given-names: Demetrios C.
+  orcid: https://orcid.org/0009-0001-8671-8878
+  affiliation: Biomaterials and Regenerative Medicine Post-Graduate Program, Pontifícia
+    Universidade Católica de São Paulo (PUC-SP), Sorocaba, SP, Brazil
+version: '0.2'
+repository-code: https://github.com/Sounio-lang/masked-return-evidence
+keywords:
+- compiler testing
+- self-compilation
+- execution tracing
+- mutation testing
