@@ -22,4 +22,10 @@ The final PASS line covers seed regeneration of the first-generation ELF, the bu
 
 Inside the extracted directory, compare `evidence/alternate.events` and `evidence/return-one.events` against `evidence/ref-events.txt`. The per-call comparisons are in `evidence/calls.tsv` and `evidence/baseline-calls.tsv`. See `provenance/README.md` for the seed history and `masked-return-replay.tgz` for the frozen inputs and tracing code.
 
-Use CITATION.cff to cite this dataset. The repository includes the same evidence archive as the release so that a source snapshot contains the replay materials.
+## Citation
+
+Agourakis, D. C. (2026). *Evidence for A masked return in the self-compilation of Sounio* (Version 0.2) [Data set]. Zenodo. [10.5281/zenodo.25806934](https://doi.org/10.5281/zenodo.25806934)
+
+For the analysis, cite the [companion preprint](https://github.com/Sounio-lang/masked-return-preprint) separately. Its v0.2 DOI is [10.5281/zenodo.25809583](https://doi.org/10.5281/zenodo.25809583).
+
+[CITATION.cff](CITATION.cff) describes the dataset. The concept DOI for all dataset versions is [10.5281/zenodo.25806933](https://doi.org/10.5281/zenodo.25806933).
