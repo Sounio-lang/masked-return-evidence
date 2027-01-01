@@ -1,6 +1,8 @@
 # A masked return in the self-compilation of Sounio
 
-This repository contains the v0.2 evidence package for the preprint by Demetrios C. Agourakis. On one frozen self-input, changing the return value of `compile_expr` first changes the trace at event 3. All 6,982 paired returns agree on the five observed buffers. The two builds emit byte-identical 97,576-byte ELF files. These observations apply to this execution. They do not establish equivalence on arbitrary inputs.
+This repository contains the v0.2.1 evidence package for the preprint by Demetrios C. Agourakis. On one frozen self-input, changing the return value of `compile_expr` first changes the trace at event 3. All 6,982 paired returns agree on the five observed buffers. The two builds emit byte-identical 97,576-byte ELF files. These observations apply to this execution. They do not establish equivalence on arbitrary inputs.
+
+Version 0.2.1 updates the citation metadata. The archive retains its original v0.2 filename and SHA-256 digest. The [original dataset](https://doi.org/10.5281/zenodo.25806934) contains the same experiment.
 
 ## Replay
 
@@ -24,8 +26,8 @@ Inside the extracted directory, compare `evidence/alternate.events` and `evidenc
 
 ## Citation
 
-Agourakis, D. C. (2026). *Evidence for A masked return in the self-compilation of Sounio* (Version 0.2) [Data set]. Zenodo. [10.5281/zenodo.25806934](https://doi.org/10.5281/zenodo.25806934)
+Agourakis, D. C. (2026). *Evidence for A masked return in the self-compilation of Sounio* (Version 0.2.1) [Data set]. Zenodo. [10.5281/zenodo.25806933](https://doi.org/10.5281/zenodo.25806933)
 
-For the analysis, cite the [companion preprint](https://github.com/Sounio-lang/masked-return-preprint) separately. Its v0.2 DOI is [10.5281/zenodo.25809583](https://doi.org/10.5281/zenodo.25809583).
+For the analysis, cite the [companion preprint](https://github.com/Sounio-lang/masked-return-preprint) separately. Its v0.2.1 DOI is [10.5281/zenodo.25845077](https://doi.org/10.5281/zenodo.25845077).
 
 [CITATION.cff](CITATION.cff) describes the dataset. The concept DOI for all dataset versions is [10.5281/zenodo.25806933](https://doi.org/10.5281/zenodo.25806933).

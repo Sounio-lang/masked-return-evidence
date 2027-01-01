@@ -8,12 +8,8 @@ authors:
   orcid: https://orcid.org/0009-0001-8671-8878
   affiliation: Biomaterials and Regenerative Medicine Post-Graduate Program, Pontifícia
     Universidade Católica de São Paulo (PUC-SP), Sorocaba, SP, Brazil
-version: '0.2'
-doi: 10.5281/zenodo.25806934
-identifiers:
-- type: doi
-  value: 10.5281/zenodo.25806933
-  description: Zenodo concept DOI for all versions
+version: '0.2.1'
+doi: 10.5281/zenodo.25806933
 repository-code: https://github.com/Sounio-lang/masked-return-evidence
 keywords:
 - compiler testing
@@ -28,6 +24,6 @@ references:
     family-names: Agourakis
     orcid: https://orcid.org/0009-0001-8671-8878
   year: 2026
-  version: '0.2'
-  doi: 10.5281/zenodo.25809583
+  version: '0.2.1'
+  doi: 10.5281/zenodo.25845077
   status: preprint
