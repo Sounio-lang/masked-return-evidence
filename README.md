@@ -26,7 +26,7 @@ Inside the extracted directory, compare `evidence/alternate.events` and `evidenc
 
 ## Citation
 
-Agourakis, D. C. (2026). *Evidence for A masked return in the self-compilation of Sounio* (Version 0.2.1) [Data set]. Zenodo. [10.5281/zenodo.25806933](https://doi.org/10.5281/zenodo.25806933)
+Agourakis, D. C. (2027). *Evidence for A masked return in the self-compilation of Sounio* (Version 0.2.1) [Data set]. Zenodo. [10.5281/zenodo.25858037](https://doi.org/10.5281/zenodo.25858037)
 
 For the analysis, cite the [companion preprint](https://github.com/Sounio-lang/masked-return-preprint) separately. Its v0.2.1 DOI is [10.5281/zenodo.25845077](https://doi.org/10.5281/zenodo.25845077).
 
